@@ -1,0 +1,1811 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write a read-only inspection script `agm/scripts/inspect-games.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466175
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551476588
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551531788
+      }
+    ],
+    "1.2 Run the script and record the findings": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466223
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551536608
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551582429
+      }
+    ],
+    "2.1 Create `agmGate.js` with the pure helpers": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466276
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551585373
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552377646
+      }
+    ],
+    "2.2 Wire R1 and R2 into `index.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466326
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552382562
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553572357
+      }
+    ],
+    "2.3 Wire R3, R4 and R5 into `index.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466398
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553579162
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554982822
+      }
+    ],
+    "3.1 Create the `agm/` project and `config.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466467
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551585927
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552377039
+      }
+    ],
+    "3.2 Implement the provider registry, shared prompt and fake providers": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466520
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552383337
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553571549
+      }
+    ],
+    "3.4 Implement `startupValidation.js` and the pure address helpers": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466568
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553579917
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554981556
+      }
+    ],
+    "3.12 Add shared-folder, game-audio and Track_List configuration and validation": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466627
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555215179
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555634755
+      }
+    ],
+    "4.1 Implement `progress.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466694
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552384123
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553573021
+      }
+    ],
+    "4.4 Implement `stateMirror.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466759
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553580908
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554982071
+      }
+    ],
+    "5.1 Implement `clueSelector.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466811
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553581465
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554979879
+      }
+    ],
+    "6.1 Implement `selection.js`, `buildRequest` and the blur stage": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466868
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553582293
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554980489
+      }
+    ],
+    "6.4 Implement `redactor.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466929
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798552384780
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798553570767
+      }
+    ],
+    "7.1 Implement `decisionLog.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551466985
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554989242
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555167726
+      }
+    ],
+    "7.3 Implement `frameStore.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467035
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554990061
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555169368
+      }
+    ],
+    "7.5 Implement `sessions.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467093
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554990527
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555168551
+      }
+    ],
+    "7.6 Implement `erasure.js` and the operator CLIs": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467143
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555216013
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555637989
+      }
+    ],
+    "7.11 Extend `decisionLog.js` with the ingestion and audio columns and kinds": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467194
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555216766
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555637196
+      }
+    ],
+    "7.12 Extend `erasure.js` to delete ingested segment identifiers": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467245
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555643963
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555805852
+      }
+    ],
+    "8.1 Implement `frameSampler.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467292
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555217571
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555635538
+      }
+    ],
+    "8.4 Implement the `whisper-local` transcriber provider": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467370
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554991413
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555170945
+      }
+    ],
+    "8.6 Implement the `cloud-openai-compatible` model provider": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467418
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554992077
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555170370
+      }
+    ],
+    "8.8 Implement `LatestFrameHolder`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467467
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555175844
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555212299
+      }
+    ],
+    "8.9 Implement the guarded transport in `localHostGuard.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467516
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555218227
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555636424
+      }
+    ],
+    "8.10 Implement the `local-openai-compatible` model provider": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467567
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555644764
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555805035
+      }
+    ],
+    "8.15 Pass `-an` in the frame capture arguments": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467614
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555645378
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555806530
+      }
+    ],
+    "9. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467660
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555810355
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556173453
+      }
+    ],
+    "10.1 Implement `socketClient.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467706
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556176992
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556400894
+      }
+    ],
+    "10.3 Implement `decisionEngine.js` with the action gate": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467753
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556177889
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556401020
+      }
+    ],
+    "11.1 Implement `agm/index.js` and wire everything together": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467800
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556633737
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565530417
+      }
+    ],
+    "11.2 Add process-level deployment config": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467853
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565538418
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565701975
+      }
+    ],
+    "11.4 Mount the shared transcript folder read-only in deployment": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467903
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565705493
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565878611
+      }
+    ],
+    "12.1 Add the Pause AI toggle": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551467977
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556178584
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556401206
+      }
+    ],
+    "12.2 Add the safety notice": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468035
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556634532
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565531291
+      }
+    ],
+    "13.1 Write the base of `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468090
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556179398
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556401480
+      }
+    ],
+    "13.4 Add the DPIA_Checklist to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468142
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556635361
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565529566
+      }
+    ],
+    "13.5 Add the privacy notice and room signage wording to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468185
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565539167
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565702798
+      }
+    ],
+    "13.6 Add the data protection guidance sections to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468235
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565706292
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565879379
+      }
+    ],
+    "13.10 Add the shared-folder and audio sections to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468279
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565884849
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798566621664
+      }
+    ],
+    "14.1 Implement the read-only file port and path guard": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468326
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556179911
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556402169
+      }
+    ],
+    "14.2 Implement `segmentParser.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468377
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556409520
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556526013
+      }
+    ],
+    "14.3 Implement `checkpointStore.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468439
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556410352
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556523625
+      }
+    ],
+    "14.4 Implement `lineReader.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468479
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556636277
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565531984
+      }
+    ],
+    "14.5 Implement `clockOffset.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468525
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556410846
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556525244
+      }
+    ],
+    "14.6 Implement `decisionWindows.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468568
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556411571
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556526563
+      }
+    ],
+    "14.7 Implement `notifyOperator.js` and `staleness.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468610
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556412149
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556524465
+      }
+    ],
+    "14.8 Implement the `shared-folder` Transcriber provider": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468659
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565539937
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565700651
+      }
+    ],
+    "15.1 Implement `playbackWindows.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468708
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556538690
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556629056
+      }
+    ],
+    "15.2 Implement `trackMatcher.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468754
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556637027
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565532708
+      }
+    ],
+    "15.3 Implement `classifier.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468802
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565540746
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565699884
+      }
+    ],
+    "15.4 Implement `echo.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468853
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565541427
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565701440
+      }
+    ],
+    "15.5 Implement the segment pipeline and class-aware `transcriptBuffer`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468900
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565706957
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565880003
+      }
+    ],
+    "16. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468944
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798566624542
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571888743
+      }
+    ],
+    "17.1 Update `decisionEngine.js` for player-speech-only decisions": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551468989
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571945044
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798572030189
+      }
+    ],
+    "17.2 Update the request builder and prompts for untrusted transcript text": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469033
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571892167
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571942083
+      }
+    ],
+    "17.3 Update `stateMirror.js` for audio clue events": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469076
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571892695
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798571941505
+      }
+    ],
+    "17.4 Wire the new modules into `agm/index.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469120
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798572033367
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798572204851
+      }
+    ],
+    "18. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469167
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798572207608
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575387103
+      }
+    ],
+    "19.1 Extend `config.js` for gestures, Region_Vision and the Calibration_Tool": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469218
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575391629
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577290941
+      }
+    ],
+    "19.2 Extend `validateStartup` for gestures, Region_Vision and the Calibration_Tool": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469260
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577530786
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579613808
+      }
+    ],
+    "19.3 Extend `decisionLog.js` with the gesture and region columns and kinds": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469301
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575392369
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577292993
+      }
+    ],
+    "20.1 Define the Pose_Estimator interface, the local-only registry and a fake estimator": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469350
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575393163
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577290156
+      }
+    ],
+    "20.2 Implement the ONNX Pose_Estimator adapters": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469393
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577531595
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579612288
+      }
+    ],
+    "20.3 Implement `gesture/headTouch.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469442
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575394007
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577292263
+      }
+    ],
+    "20.4 Implement `gesture/gestureMachine.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469485
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798575394771
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577291721
+      }
+    ],
+    "20.5 Implement `gesture/frameSource.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469536
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577532323
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579611489
+      }
+    ],
+    "20.6 Implement `gesture/poseWorker.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469583
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579616657
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579681557
+      }
+    ],
+    "20.7 Implement the booking team-size store and the `agm:booking` CLI": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469634
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577533374
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579613075
+      }
+    ],
+    "20.8 Implement the pure Hint_Request router functions": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469686
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577299749
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577400210
+      }
+    ],
+    "20.9 Implement the router wrapper and the shared `commitClue`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469734
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579685277
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579798093
+      }
+    ],
+    "20.10 Implement `gesture/gestureController.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469776
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579844899
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580028880
+      }
+    ],
+    "20.11 Add the gesture privacy lint rule": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469825
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579686137
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579797434
+      }
+    ],
+    "21.1 Implement `calibration/schema.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469881
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577300571
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577401023
+      }
+    ],
+    "21.2 Implement `calibration/validate.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469930
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577535797
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579610706
+      }
+    ],
+    "21.3 Implement `calibration/store.js` and `agm:calibration:check`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551469982
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579686976
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579796634
+      }
+    ],
+    "21.4 Implement `region/imaging.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470029
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579617415
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579680579
+      }
+    ],
+    "21.5 Implement `region/comparator.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470079
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577301571
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577402526
+      }
+    ],
+    "21.6 Implement `region/occlusion.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470128
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577302160
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577399852
+      }
+    ],
+    "21.7 Implement `region/regionTracker.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470187
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577302788
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577402048
+      }
+    ],
+    "21.8 Implement `region/regionSelector.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470239
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577411898
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577524625
+      }
+    ],
+    "21.9 Implement `region/drift.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470285
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577412709
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577523835
+      }
+    ],
+    "21.10 Implement `region/availability.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470335
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577413345
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798577523123
+      }
+    ],
+    "21.11 Implement `region/cropBuilder.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470406
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579687686
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579794895
+      }
+    ],
+    "21.12 Extend `frameStore.js` and `erasure.js` for Region_Crops": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470452
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579688590
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579795933
+      }
+    ],
+    "21.13 Extend `frameSampler.js` with on-demand capture and a Frame callback": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470503
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579800762
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579842171
+      }
+    ],
+    "21.14 Implement the Calibration_Tool server and operator authentication": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470556
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579845656
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580029652
+      }
+    ],
+    "21.15 Implement the Calibration_Tool page": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470608
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580032758
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580548491
+      }
+    ],
+    "21.16 Add the region privacy lint rule": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470660
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580033661
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580548373
+      }
+    ],
+    "22. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470710
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580551380
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580649080
+      }
+    ],
+    "23.1 Update `decisionEngine.js` for Request_Source and router hooks": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470761
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580652152
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580767855
+      }
+    ],
+    "23.2 Carry Region_Crops in model requests and prompts": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470814
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580652934
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580768629
+      }
+    ],
+    "23.3 Integrate Region_Vision into `decisionEngine.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470864
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580773028
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581062169
+      }
+    ],
+    "23.4 Wire gestures, calibration and Region_Vision into `agm/index.js`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470926
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581065685
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581462994
+      }
+    ],
+    "23.5 Add deployment settings for gestures and Region_Vision": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551470978
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580653739
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580769423
+      }
+    ],
+    "24.1 Add the gesture and region compliance items to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551471113
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580654516
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580770163
+      }
+    ],
+    "24.2 Add the gesture guide and the calibration guide to `agm/README.md`": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551471189
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580773613
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581062841
+      }
+    ],
+    "25. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551471272
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581465722
+      },
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581768907
+      }
+    ],
+    "1. Confirm the real games.json shapes": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798551582495
+      }
+    ],
+    "5. Clue selection": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554979976
+      }
+    ],
+    "6. Input selection and face blur": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554980549
+      }
+    ],
+    "4. Progress model and state mirror": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554982142
+      }
+    ],
+    "2. Server changes in index.js (R1 to R5)": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798554982892
+      }
+    ],
+    "3. AGM scaffold, configuration and provider registry": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555634825
+      }
+    ],
+    "7. Persistence: decision log, frame store, sessions and erasure": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555805907
+      }
+    ],
+    "8. Frame capture, transcription and model providers": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798555806617
+      }
+    ],
+    "10. Socket client and decision engine": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798556401096
+      }
+    ],
+    "12. gm.html pause toggle and safety notice": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565531367
+      }
+    ],
+    "14. Shared-folder transcript ingestion": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565700740
+      }
+    ],
+    "11. AGM entry point and deployment": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565878691
+      }
+    ],
+    "15. Game-audio exclusion, Track_List matching and echo handling": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798565880056
+      }
+    ],
+    "13. Documentation": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798566621731
+      }
+    ],
+    "17. Wire ingestion, audio exclusion and echo handling into the engine and entry point": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798572205021
+      }
+    ],
+    "19. Gesture and region configuration, startup validation and Decision_Log additions": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798579613874
+      }
+    ],
+    "20. Gesture pipeline": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580028957
+      }
+    ],
+    "21. Calibration and Region_Vision": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798580548537
+      }
+    ],
+    "24. Documentation for gestures and regions": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581062907
+      }
+    ],
+    "23. Wire gestures and Region_Vision into the engine, requests and entry point": [
+      {
+        "executionId": "afb52edd-10d0-4b29-a496-4374bc9f9482",
+        "chatSessionId": "sess_62c60573-d088-4c45-8058-86bc4e773630",
+        "timestamp": 1798581463118
+      }
+    ]
+  }
+}

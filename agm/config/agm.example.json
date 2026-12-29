@@ -1,0 +1,133 @@
+{
+    "serverUrl": "http://localhost:3000",
+    "minClueGapSec": 180,
+    "defaultStallSec": 420,
+    "frameIntervalSec": 5,
+    "frameRetentionSec": 3600,
+    "logRetentionDays": 30,
+    "transcriptRetentionDays": 7,
+    "mode": "cloud",
+    "decisionMode": "vision",
+    "textOnly": { "frameCapture": "skip" },
+    "faceBlur": true,
+    "redaction": { "enabled": true, "names": ["Alice", "Bob"] },
+    "governance": {
+        "dpiaRef": "DPIA-2025-01",
+        "dpiaDate": "2025-01-15",
+        "liaRef": "LIA-2025-01",
+        "liaDate": "2025-01-15"
+    },
+    "privacy": {
+        "providerName": "example-provider",
+        "region": "GB",
+        "providerRetentionDays": 0,
+        "maxProviderRetentionDays": 0,
+        "processorStatus": "processor",
+        "dpaRef": "DPA-EXAMPLE-01",
+        "noTraining": true,
+        "transferMechanism": "",
+        "transferRef": ""
+    },
+    "selection": { "maxFrames": 3, "maxTranscriptSec": 120, "everyNthFrame": 2 },
+    "transcriber": { "kind": "whisper-local", "options": { "model": "base.en" } },
+    "cloudModel": { "kind": "cloud-openai-compatible", "options": { "model": "example-model" }, "timeoutMs": 15000 },
+    "localModel": { "kind": "local-openai-compatible", "endpoint": "http://127.0.0.1:11434/v1", "model": "example-model", "timeoutMs": 30000 },
+    "localHostAllowlist": ["127.0.0.1", "localhost"],
+    "sharedTranscripts": {
+        "folder": "/srv/copperfield/transcripts",
+        "pollIntervalSec": 2,
+        "partialLineTimeoutSec": 10,
+        "maxLineBytes": 8192,
+        "maxSegmentChars": 1000,
+        "maxBytesPerPoll": 262144,
+        "maxSegmentsPerMinute": 120,
+        "maxFileBytes": 52428800,
+        "malformedThreshold": { "count": 5, "periodSec": 60 },
+        "stalenessSec": 90,
+        "futureToleranceSec": 5,
+        "clockSamples": 10,
+        "writeLatencySec": 1,
+        "maxPlausibleOffsetSec": 120,
+        "settleSec": 10,
+        "maxTranscriptAgeSec": 120,
+        "logRetentionDays": 7
+    },
+    "games": {
+        "example-game": {
+            "enabled": true,
+            "expectedTeamSize": 4,
+            "requiredRegionTickItems": ["example-item"],
+            "puzzles": { "example-item": { "evidenceKeywords": ["placeholder"] } },
+            "introMedia": "media/example-game/intro.mp4",
+            "backgroundTrack": "media/example-game/background.mp3",
+            "backgroundStates": ["running"],
+            "introDefaultSec": 90,
+            "clipDefaultSec": 20,
+            "latencySec": 1,
+            "extraSec": 3,
+            "minOverlapFraction": 0.6,
+            "playbackChannels": ["playback"],
+            "trackMatch": { "threshold": 0.8, "lowerThreshold": 0.6, "minWords": 4, "adjacencyGapSec": 4 },
+            "echo": { "recentClueSec": 60, "reactionWindowSec": 20 },
+            "tracks": [
+                { "path": "media/example-game/intro.mp4", "title": "Intro video", "durationSec": 85, "lyrics": "placeholder script text" },
+                { "path": "media/example-game/background.mp3", "title": "Background music", "durationSec": 240 }
+            ]
+        }
+    },
+    "gesture": {
+        "enabled": false,
+        "frameRate": 3,
+        "frameWidth": 640,
+        "majorityFraction": 0.5,
+        "holdSec": 1,
+        "windowSec": 3,
+        "minVisiblePeople": 2,
+        "keypointConfidence": 0.5,
+        "headProximity": 0.6,
+        "cooldownSec": 120,
+        "minGapSec": 60,
+        "deferralExpirySec": 30,
+        "sourceTimeoutSec": 30,
+        "poseEstimator": { "kind": "onnx-local", "options": { "modelPath": "models/example-pose.onnx" } }
+    },
+    "regionVision": {
+        "enabled": false,
+        "calibration": "config/agm-calibrations/example-room.json",
+        "fullFrames": false,
+        "whenUnavailable": "full-frames",
+        "changeThreshold": 0.05,
+        "pixelDelta": 25,
+        "confirmationCount": 3,
+        "occlusion": { "personOverlapFraction": 0.3, "skinChangeFraction": 0.4, "maxOccludedSec": 20 },
+        "drift": { "shiftFraction": 0.02, "minCorrelation": 0.8, "lumaDelta": 40, "sharpnessRatio": 0.5, "confirmSamples": 3, "clearSamples": 3 },
+        "overlapAllowance": 0,
+        "minRegionSize": 0.02,
+        "staleCalibrationDays": 30,
+        "maxCrops": 6,
+        "requireModelConfirmation": false
+    },
+    "calibrationTool": {
+        "enabled": false,
+        "bind": "127.0.0.1",
+        "port": 3103,
+        "dir": "config/agm-calibrations",
+        "allowedHosts": ["127.0.0.1:3103"],
+        "operatorsFile": "config/agm-operators.json"
+    },
+    "operatorViewPort": 3102,
+    "alertWebhookUrl": "https://example.invalid/agm-alert",
+    "instances": [
+        {
+            "instanceId": 0,
+            "cameraId": "default",
+            "enabled": false,
+            "governance": {},
+            "rtspUrl": "rtsp://camera.example.invalid/stream",
+            "gameKey": "example-game",
+            "transcript": { "room": "example-room", "log": "example-room/instance-0.jsonl", "rotatedGlob": "instance-0.*.jsonl", "clockOffsetSec": 0 },
+            "puzzles": {},
+            "audioVersions": {}
+        }
+    ]
+}

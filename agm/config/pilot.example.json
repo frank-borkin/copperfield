@@ -1,0 +1,240 @@
+{
+    "instances": [
+        {
+            "instanceId": 0,
+            "enabled": false,
+            "gameKey": "An Hour to Kill",
+            "puzzles": {
+                "Open trunk": {
+                    "stages": [
+                        {
+                            "category": "Trunk",
+                            "text": "There is a padlock on Ruby's trunk. Have you found the key yet?"
+                        },
+                        {
+                            "category": "Trunk",
+                            "text": "You've missed a key in the box below the mirror"
+                        }
+                    ]
+                },
+                "Open colour drawer": {
+                    "stages": [
+                        {
+                            "category": "Peg Game",
+                            "text": "One of the padlocks is multi-coloured...\nHave you seen anything else in the room with the same colours as the lock?"
+                        },
+                        {
+                            "category": "Peg Game",
+                            "text": "There is a peg game on the desk. Have you seen a padlock involving colours?"
+                        },
+                        {
+                            "category": "Peg Game",
+                            "text": "Think red, blue, green & yellow..."
+                        }
+                    ]
+                },
+                "Open dictionary": {
+                    "stages": [
+                        {
+                            "category": "Dictionary",
+                            "text": "Are you sure you've checked everything on the desk?"
+                        },
+                        {
+                            "category": "Dictionary",
+                            "text": "Have you checked under all the silver coasters?"
+                        },
+                        {
+                            "category": "Dictionary",
+                            "text": "Try 852 in the locked book from the trunk."
+                        }
+                    ]
+                },
+                "Start decoding": {
+                    "stages": [
+                        {
+                            "category": "Decoding",
+                            "text": "You can pull that drawer out."
+                        },
+                        {
+                            "category": "Decoding",
+                            "text": "Make sure you check all the drawers you've opened carefully."
+                        }
+                    ]
+                },
+                "Finish decoding": {
+                    "stages": [
+                        {
+                            "category": "Decoding",
+                            "text": "You have the right idea, but you are doing it the wrong way around. The first letter should be B."
+                        },
+                        {
+                            "category": "Decoding",
+                            "text": "Could you use A=C and the code wheel to decode the message from the dictionary? If you do it right, the first letter will be B."
+                        },
+                        {
+                            "category": "Decoding",
+                            "text": "You either go inside out or outside in. You started correct but switched ;)"
+                        },
+                        {
+                            "category": "Decoding",
+                            "text": "Using the code A=C you found plus the wheel cipher you uncovered, solve the word puzzle you discovered earlier from the trunk. If you do it right, the first letter should be B."
+                        }
+                    ]
+                },
+                "Complete posters 1": {
+                    "stages": [
+                        {
+                            "category": "Breakfast with",
+                            "text": "The solution hinges on those posters!"
+                        },
+                        {
+                            "category": "Breakfast with",
+                            "text": "Are you sure they're in the right order?"
+                        },
+                        {
+                            "category": "Breakfast with",
+                            "text": "The word puzzle decoded is:\nBreakfast\nWith\nSinging\nBirds\nHave you seen these in the room somewhere?"
+                        },
+                        {
+                            "category": "Breakfast with",
+                            "text": "BREAKFAST at Tiffany's\nGone WITH the wind\nSINGING in the rain\nThe BIRDS"
+                        }
+                    ]
+                },
+                "Complete posters 2": {
+                    "stages": [
+                        {
+                            "category": "Feeling Magnificent",
+                            "text": "What do you see in the drawer you just opened?"
+                        },
+                        {
+                            "category": "Feeling Magnificent",
+                            "text": "Put the mirror on its outline, and slowly close the drawer.\nWhat can you see in its reflection?"
+                        },
+                        {
+                            "category": "Feeling Magnificent",
+                            "text": "Sounds like the kind of thing you would see on a movie poster..."
+                        },
+                        {
+                            "category": "Feeling Magnificent",
+                            "text": "Feeling\nMagnificent\nPassion\nDarling\nHave you seen those in the room somewhere else?"
+                        }
+                    ]
+                },
+                "Complete husbands 1": {
+                    "stages": [
+                        {
+                            "category": "Husbands 1",
+                            "text": "You might find it easiest to put the cards in order and match them up to the portraits. You should have 9 cards in total."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "Now using the cards you have collected, with the photo frames on the wall, find out which husband matches each description and work out the numbers you need..."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "Think numbers, not letters.\nThe tallest was the FIFTH husband..."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "If you know that Frank is the first husband, then the second husband will mention him in his card..."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "Miserable people don't always look that way."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "You can work out the tallest and the smoker from their pictures.\nThe shortest fit in perfectly at the circus.\nThe miserable had a fantastic moustache.\nJudge Brian was always well paid."
+                        },
+                        {
+                            "category": "Husbands 1",
+                            "text": "The tallest is 5.\nThe shortest is 9.\nThe miserable is 6.\nThe wealthiest is 8.\nThe smoker is 2."
+                        }
+                    ]
+                },
+                "Complete husbands 2": {
+                    "stages": [
+                        {
+                            "category": "Husbands 2",
+                            "text": "Joseph Jackson was the oldest.\nFrank was the dentist."
+                        }
+                    ]
+                },
+                "Turn light off": {
+                    "stages": [
+                        {
+                            "category": "UV",
+                            "text": "Put the coat on."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "Close the trunk."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "Reflect on your situation."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "If you find yourself reflecting on your situation, maybe you will find your next clue while the lights are out..."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "Keep going."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "Look at the locks you haven't opened."
+                        },
+                        {
+                            "category": "UV",
+                            "text": "You have the right name for that lock..."
+                        }
+                    ]
+                },
+                "Open compass lock": {
+                    "stages": [
+                        {
+                            "category": "Compass",
+                            "text": "You may be able to Act out the directions..."
+                        },
+                        {
+                            "category": "Compass",
+                            "text": "Ruby is in a four act play,\nlearn more about it and be on your way!"
+                        },
+                        {
+                            "category": "Compass",
+                            "text": "Left, Down, Right, Right is correct."
+                        }
+                    ]
+                },
+                "Count bracelets": {
+                    "stages": [
+                        {
+                            "category": "Pearls",
+                            "text": "What does it say on the box?"
+                        },
+                        {
+                            "category": "Pearls",
+                            "text": "What are the bracelets made of?"
+                        },
+                        {
+                            "category": "Pearls",
+                            "text": "Number of pearls, not number of bracelets."
+                        },
+                        {
+                            "category": "Pearls",
+                            "text": "There are 18 pearls on each bracelet"
+                        },
+                        {
+                            "category": "Pearls",
+                            "text": "Imagine you missed a bracelet or two... how many pearls would you have?"
+                        }
+                    ]
+                }
+            },
+            "audioVersions": {}
+        }
+    ]
+}

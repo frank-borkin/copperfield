@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGM Calibration Tool</title>
+<style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #1b1b1f; color: #eee; }
+    header { padding: 8px 16px; background: #2a2a31; display: flex; gap: 12px; align-items: center; }
+    main { display: flex; gap: 16px; padding: 16px; align-items: flex-start; }
+    section { background: #26262c; padding: 12px; border-radius: 6px; }
+    #stage { flex: 1 1 auto; min-width: 0; }
+    #side { width: 340px; flex: 0 0 340px; }
+    canvas { max-width: 100%; background: #000; cursor: crosshair; display: block; }
+    input, select, button { font: inherit; padding: 4px 8px; margin: 2px 0; }
+    button { cursor: pointer; }
+    button.active { outline: 2px solid #4da3ff; }
+    .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .hidden { display: none; }
+    ul { padding-left: 18px; margin: 4px 0; }
+    li.sel > span { font-weight: bold; color: #7fd1ff; }
+    #issues { color: #ff8a8a; }
+    #status { color: #9fe39f; min-height: 1.2em; }
+    h2, h3 { margin: 8px 0 4px; font-size: 1em; }
+    label { display: block; margin-top: 4px; }
+</style>
+</head>
+<body>
+<header>
+    <strong>AGM Calibration Tool</strong>
+    <span id="who"></span>
+    <button id="logout" class="hidden">Log out</button>
+</header>
+
+<main id="login-view">
+    <section>
+        <h2>Operator login</h2>
+        <form id="login-form" autocomplete="off">
+            <label>Name <input id="login-name" required></label>
+            <label>Token <input id="login-token" type="password" required></label>
+            <button type="submit">Log in</button>
+        </form>
+        <div id="login-error" style="color:#ff8a8a"></div>
+    </section>
+</main>
+
+<main id="tool-view" class="hidden">
+    <section id="stage">
+        <div class="row">
+            <label>Instance <input id="instance" type="number" min="0" step="1" value="0" style="width:5em"></label>
+            <button id="load">Load calibration</button>
+            <button id="snap">Take snapshot</button>
+            <span id="version"></span>
+        </div>
+        <div class="row">
+            <button id="tool-rect" class="active">Rectangle</button>
+            <button id="tool-poly">Polygon</button>
+            <button id="poly-finish">Finish polygon</button>
+            <button id="tool-drift">Mark drift area</button>
+            <button id="undo-draw">Cancel drawing</button>
+        </div>
+        <canvas id="canvas" width="960" height="540"></canvas>
+        <div id="status" role="status"></div>
+        <div id="issues" role="alert"></div>
+    </section>
+    <section id="side">
+        <h2>Regions</h2>
+        <ul id="regions"></ul>
+        <div id="editor" class="hidden">
+            <h3>Selected Region</h3>
+            <label>Name <input id="r-name"></label>
+            <label>Tick_Item
+                <select id="r-tick"></select>
+            </label>
+            <label>Initial state <select id="r-initial"></select></label>
+            <h3>Region_States</h3>
+            <ul id="states"></ul>
+            <div class="row">
+                <input id="s-new" placeholder="state name" size="14">
+                <button id="s-add">Add state</button>
+            </div>
+            <button id="r-delete">Delete Region</button>
+        </div>
+        <h2>Drift_Reference_Area</h2>
+        <div id="drift-info">Not set</div>
+        <button id="drift-capture">Capture drift reference</button>
+        <button id="drift-clear">Clear</button>
+        <h2>Calibration</h2>
+        <div class="row">
+            <button id="validate">Validate</button>
+            <button id="save">Save</button>
+        </div>
+        <button id="drift-override" title="Operator override of a drift alert">Override drift alert</button>
+    </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
