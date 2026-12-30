@@ -30,6 +30,14 @@ spec:
               path: /status.txt
               port: 3000
               scheme: HTTP
+          env:
+            # Shared secret the AGM presents at the socket.io handshake.
+            # Create it with: kubectl create secret generic agm-secret --from-literal=AGM_SHARED_SECRET=<value>
+            - name: AGM_SHARED_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: agm-secret
+                  key: AGM_SHARED_SECRET
       affinity:
         podAntiAffinity:
           preferredDuringSchedulingIgnoredDuringExecution:
@@ -42,3 +50,148 @@ spec:
                       values:
                         - web
                 topologyKey: kubernetes.io/hostname
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: copperfield
+spec:
+  selector:
+    app: copperfield
+  ports:
+    - name: nodejs
+      port: 3000
+      targetPort: 3000
+---
+# Automated Games Master: its own container and image, separate from the server.
+# A Deployment cannot use restartPolicy OnFailure, so this is a Job. The pod restarts
+# on failure up to backoffLimit times. Exit code 78 (configuration refusal) fails the
+# Job at once, so a bad configuration does not loop.
+# The server runs two replicas; the AGM talks to one Service address and must run once.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: copperfield-agm
+  labels:
+    app: copperfield-agm
+spec:
+  completions: 1
+  parallelism: 1
+  backoffLimit: 5
+  podFailurePolicy:
+    rules:
+      - action: FailJob
+        onExitCodes:
+          containerName: agm
+          operator: In
+          values: [78]
+  template:
+    metadata:
+      labels:
+        app: copperfield-agm
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: agm
+          image: frankborkin/copperfield-agm
+          imagePullPolicy: Always
+          ports:
+            # Calibration_Tool. Must equal calibrationTool.port in agm.json. The tool refuses a
+            # bind that is not loopback or a private address, so set calibrationTool.bind to
+            # the pod's private address. The NetworkPolicy below limits who can reach it.
+            - name: calibration
+              containerPort: 3103
+              protocol: TCP
+          env:
+            - name: AGM_SERVER_URL
+              value: http://copperfield:3000
+            - name: AGM_SHARED_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: agm-secret
+                  key: AGM_SHARED_SECRET
+          volumeMounts:
+            - name: agm-data
+              mountPath: /data
+            # Mount agm.json and secrets.json (untracked) here, for example from a Secret.
+            - name: agm-config
+              mountPath: /usr/src/app/agm/config/agm.json
+              subPath: agm.json
+              readOnly: true
+            # Shared_Transcript_Folder written by the Room_Devices. The AGM only reads it.
+            # The path must equal sharedTranscripts.folder in agm.json. Not mounted in the server.
+            - name: agm-transcripts
+              mountPath: /srv/copperfield/transcripts
+              readOnly: true
+            # Calibrations and Reference_Images. Persistent, so they survive Job restarts.
+            # calibrationTool.dir is relative to the working directory /usr/src/app/agm.
+            - name: agm-calibrations
+              mountPath: /usr/src/app/agm/config/agm-calibrations
+            # Operators file (names, salts, scrypt hashes) from a Secret. The path must equal
+            # calibrationTool.operatorsFile. Create it with:
+            #   kubectl create secret generic agm-operators --from-file=agm-operators.json
+            - name: agm-operators
+              mountPath: /usr/src/app/agm/config/agm-operators.json
+              subPath: agm-operators.json
+              readOnly: true
+            # Pose model files. Not in the image. The path must equal poseEstimator.options.modelPath.
+            - name: agm-models
+              mountPath: /opt/agm/models
+              readOnly: true
+      volumes:
+        - name: agm-calibrations
+          persistentVolumeClaim:
+            claimName: agm-calibrations
+        - name: agm-operators
+          secret:
+            secretName: agm-operators
+            defaultMode: 0400
+        # Replace the claim with the storage that holds the ONNX pose model files.
+        - name: agm-models
+          persistentVolumeClaim:
+            claimName: agm-models
+            readOnly: true
+        - name: agm-data
+          emptyDir: {}
+        # Replace the claim with the storage that holds the Room_Devices' Transcript_Logs.
+        - name: agm-transcripts
+          persistentVolumeClaim:
+            claimName: agm-transcripts
+            readOnly: true
+        - name: agm-config
+          secret:
+            secretName: agm-config
+---
+# Calibration_Tool access. ClusterIP only: nothing here is published outside the cluster.
+apiVersion: v1
+kind: Service
+metadata:
+  name: copperfield-agm-calibration
+spec:
+  selector:
+    app: copperfield-agm
+  ports:
+    - name: calibration
+      port: 3103
+      targetPort: calibration
+---
+# Only the venue network may reach the Calibration_Tool (live room snapshots over plain HTTP).
+# Replace the CIDR with the venue network. All other ingress to the AGM pod is denied.
+# Needs a CNI that enforces NetworkPolicy.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: copperfield-agm-calibration
+spec:
+  podSelector:
+    matchLabels:
+      app: copperfield-agm
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - ipBlock:
+            cidr: 192.168.0.0/16
+      ports:
+        - protocol: TCP
+          port: 3103

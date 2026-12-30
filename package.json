@@ -22,6 +22,13 @@
     "scripts": {
         "release": "git commit -m \"$COMMIT_MSG\" -a && npm version patch && git push --follow-tags",
         "start": "node index.js",
+        "agm": "node agm/index.js",
+        "agm:log": "node agm/src/logCli.js",
+        "agm:erase": "node agm/src/eraseCli.js",
+        "agm:sessions": "node agm/src/sessionsCli.js",
+        "agm:booking": "node agm/scripts/booking.js",
+        "agm:calibration:check": "node agm/scripts/calibration-check.js",
+        "agm:test": "NODE_ENV=test node --test agm/test/",
         "test": "eslint"
     },
     "devDependencies": {

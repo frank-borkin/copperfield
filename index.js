@@ -32,6 +32,13 @@ import {
     getAverageTickTimes,
 } from './db.js'
 import { generateServiceWorker } from './generate-sw.js'
+import {
+    secretMatches,
+    allowGmName,
+    guard,
+    validInstance,
+    agmEventAllowed,
+} from './agmGate.js'
 
 const require = createRequire(import.meta.url)
 const __filename = fileURLToPath(import.meta.url)
@@ -162,6 +169,75 @@ games.forEach(function (g) {
 
 instances.forEach((i) => (i.timerStarted = false))
 
+// Server-side AGM gating (R1, R2). agm_paused is populated by the pause switch.
+var agm_paused = Array() //Boolean per instance
+const AGM_SHARED_SECRET = process.env.AGM_SHARED_SECRET || ''
+
+// Optional agmEnabled flag on the instance object in games.json
+function agm_enabled(i) {
+    return instances[i]?.agmEnabled === true
+}
+
+// R4: bounded record of the most recent clue, audioclue and tickitem actions,
+// per instance. Reset on game reset. Exposed in status for the AGM.
+const MAX_LAST_ACTIONS = 20
+var last_actions = Array() //[{ t, gm, type, item?, text? }]. Per instance
+
+function recordAction(instance, action) {
+    if (!Array.isArray(last_actions[instance])) last_actions[instance] = []
+    last_actions[instance].push(Object.assign({ t: Date.now() }, action))
+    if (last_actions[instance].length > MAX_LAST_ACTIONS) {
+        last_actions[instance].splice(
+            0,
+            last_actions[instance].length - MAX_LAST_ACTIONS
+        )
+    }
+}
+
+function clockString(timeLeft) {
+    const mins = Math.floor(timeLeft / 60)
+    const seconds = Math.floor(timeLeft - mins * 60)
+    return `${padStart(mins, 2, '0')}:${padStart(seconds, 2, '0')}`
+}
+
+function gateCtx() {
+    return { instances, state, tick_items, agm_paused, agm_enabled }
+}
+
+// gm.html sends the instance as a string (an <option> value), which array
+// indexing has always accepted. Normalise numeric strings from human sockets
+// so the strict integer check in guard() does not reject them. AGM sockets
+// must send integers.
+function normaliseInstance(socket, data) {
+    if (
+        !socket.data.isAgm &&
+        data &&
+        typeof data.instance === 'string' &&
+        /^\d+$/.test(data.instance)
+    ) {
+        data.instance = Number(data.instance)
+    }
+}
+
+function gateEvent(socket, data, kind) {
+    normaliseInstance(socket, data)
+    return guard(socket, data, kind, gateCtx())
+}
+
+// Authenticate AGM connections once, at the handshake. Human gm.html clients
+// do not set auth.role and are unaffected. Fails closed if no secret is set.
+io.use((socket, next) => {
+    const auth = socket.handshake.auth || {}
+    if (auth.role === 'agm') {
+        if (!secretMatches(auth.secret, AGM_SHARED_SECRET)) {
+            logger.warn('AGM connection rejected', { gm: 'System' })
+            return next(new Error('unauthorized'))
+        }
+        socket.data.isAgm = true
+    }
+    next()
+})
+
 // Build the initial checklist *completion* state for an instance as a
 // { label: false } map. Every configured item starts uncompleted. The bool in
 // the config (instance.tickItems values) is a separate concern (room-screen
@@ -219,6 +295,19 @@ function getTimeLeft(instance) {
 }
 
 io.on('connection', (socket) => {
+    // An authenticated AGM socket may only emit gm, clue, audioclue and
+    // tickitem. Anything else (action, showitem, agm_pause...) is dropped.
+    socket.use((packet, next) => {
+        if (socket.data.isAgm && !agmEventAllowed(packet[0])) {
+            logger.warn('Dropped disallowed AGM event', {
+                gm: 'System',
+                event: String(packet[0]),
+            })
+            return
+        }
+        next()
+    })
+
     // When a room client connects
     socket.on('register', (instance, callback) => {
         // Find the instance number in the instances array, get the index into i
@@ -275,6 +364,7 @@ io.on('connection', (socket) => {
 
     // This is a bit of a FSM
     socket.on('action', (data) => {
+        if (!allowGmName(socket, data)) return
         var timeLeft = getTimeLeft(data.instance)
         const mins = Math.floor(timeLeft / 60)
         const seconds = Math.floor(timeLeft - mins * 60)
@@ -305,6 +395,7 @@ io.on('connection', (socket) => {
                     tick_items[data.instance] = initialTickItems(instances[data.instance])
                     tick_times[data.instance] = initialTickTimes(instances[data.instance])
                     shown_items[data.instance] = initialShownItems(instances[data.instance])
+                    last_actions[data.instance] = []
                     logger.info('Game auto reset', {
                         gm: 'System',
                         game: games[data.instance].name,
@@ -354,6 +445,7 @@ io.on('connection', (socket) => {
                 tick_items[data.instance] = initialTickItems(instances[data.instance])
                 tick_times[data.instance] = initialTickTimes(instances[data.instance])
                 shown_items[data.instance] = initialShownItems(instances[data.instance])
+                last_actions[data.instance] = []
                 logger.info('Game reset', {
                     gm: data.gm,
                     game: games[data.instance].name,
@@ -384,6 +476,7 @@ io.on('connection', (socket) => {
 
     // Am empty string clears the screen, anything else is a clue
     socket.on('clue', (data) => {
+        if (!gateEvent(socket, data, 'clue')) return
         clearTimeout(timeouts[data.instance]) //If we send 2 clues within 60s we need to make sure the first doesn't clean out the second.
         clues[data.instance] = data.clue
         var timeLeft = getTimeLeft(data.instance)
@@ -406,6 +499,11 @@ io.on('connection', (socket) => {
             log[data.instance] =
                 `${padStart(mins, 2, '0')}:${padStart(seconds, 2, '0')} ${data.gm} sent clue: ${data.clue}<br>${log[data.instance]}`
             num_clues[data.instance]++
+            recordAction(data.instance, {
+                gm: data.gm,
+                type: 'clue',
+                text: data.clue,
+            })
         }
         timeouts[data.instance] = setTimeout(() => {
             clues[data.instance] = ''
@@ -417,6 +515,7 @@ io.on('connection', (socket) => {
     })
 
     socket.on('audioclue', (data) => {
+        if (!gateEvent(socket, data, 'audioclue')) return
         audioclues[data.instance] = data.audioclue
         var timeLeft = getTimeLeft(data.instance)
         const mins = Math.floor(timeLeft / 60)
@@ -429,9 +528,15 @@ io.on('connection', (socket) => {
         log[data.instance] =
             `${padStart(mins, 2, '0')}:${padStart(seconds, 2, '0')} ${data.gm} sent audioclue: ${data.audioclue}<br>${log[data.instance]}`
         num_clues[data.instance]++
+        recordAction(data.instance, {
+            gm: data.gm,
+            type: 'audioclue',
+            text: data.audioclue,
+        })
     })
 
     socket.on('tickitem', (data) => {
+        if (!gateEvent(socket, data, 'tickitem')) return
         // data.item is the checklist item label (key into the tickItems map).
         tick_items[data.instance][data.item] = data.value
         var timeLeft = getTimeLeft(data.instance)
@@ -449,9 +554,40 @@ io.on('connection', (socket) => {
             value: data.value,
             timeLeftSeconds: timeLeft,
         })
+        const verb = data.value ? 'ticked' : 'unticked'
+        logger.info(`Item ${verb}`, {
+            gm: data.gm,
+            game: games[data.instance].name,
+            item: data.item,
+        })
+        log[data.instance] =
+            `${clockString(timeLeft)} ${data.gm} ${verb} ${data.item}<br>${log[data.instance]}`
+        recordAction(data.instance, {
+            gm: data.gm,
+            type: 'tickitem',
+            item: data.item,
+        })
+    })
+
+    // R3: human-only pause switch for the AGM. Not reset by game reset.
+    socket.on('agm_pause', (data) => {
+        if (socket.data.isAgm) return
+        normaliseInstance(socket, data)
+        if (!validInstance(data, instances.length)) return
+        if (!allowGmName(socket, data)) return
+        if (typeof data.paused !== 'boolean') return
+        agm_paused[data.instance] = data.paused
+        const verb = data.paused ? 'paused' : 'resumed'
+        logger.info(`AI ${verb}`, {
+            gm: data.gm,
+            game: games[data.instance].name,
+        })
+        log[data.instance] =
+            `${clockString(getTimeLeft(data.instance))} ${data.gm} ${verb} AI<br>${log[data.instance]}`
     })
 
     socket.on('showitem', (data) => {
+        if (!allowGmName(socket, data)) return
         // data.item is the checklist item label. Toggles room-screen visibility.
         shown_items[data.instance][data.item] = data.value
     })
@@ -465,7 +601,7 @@ io.on('connection', (socket) => {
         // two caused clues for one instance to be broadcast to another
         // instance's room (e.g. a clue for id 5 playing on id 0).
         var instanceId = instances[instance].id
-        socket.to('instance' + instanceId).emit('status', {
+        io.to('instance' + instanceId).emit('status', {
             instance: instanceId,
             // We build the clock on our side as a string
             time:
@@ -481,7 +617,10 @@ io.on('connection', (socket) => {
             log: log[instance],
             tick_items: tick_items[instance],
             tick_times: tick_times[instance],
-            shown_items: shown_items[instance]
+            shown_items: shown_items[instance],
+            agm_paused: agm_paused[instance],
+            agm_enabled: agm_enabled(instance),
+            last_actions: last_actions[instance],
         })
     }
 
@@ -501,6 +640,8 @@ io.on('connection', (socket) => {
             tick_items[j] = initialTickItems(instances[j])
             tick_times[j] = initialTickTimes(instances[j])
             shown_items[j] = initialShownItems(instances[j])
+            last_actions[j] = []
+            agm_paused[j] = false
             // Pass the ARRAY INDEX; sendStatus translates it to the instance
             // id for the room name.
             setInterval(sendStatus, 1000, j)
