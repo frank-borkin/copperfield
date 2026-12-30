@@ -110,3 +110,12 @@ config/copperfield.db-wal
 
 # Service worker generated at container start by generate-sw.js
 public/sw.js
+
+# Automated Games Master: untracked config, secrets and runtime data
+agm/config/agm.json
+agm/config/secrets.json
+config/agm.db*
+config/agm-frames/
+config/agm-calibrations/
+config/agm-operators.json
+agm/config/agm-operators.json
