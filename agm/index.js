@@ -22,6 +22,7 @@ import { createInstanceView, applyStatus } from './src/stateMirror.js'
 import { createProgress } from './src/progress.js'
 import { validateOverlay } from './src/clueSelector.js'
 import { createFrameSampler } from './src/frameSampler.js'
+import { createTiledCapture } from './src/tiledCapture.js'
 import { createLatestFrameHolder } from './src/latestFrameHolder.js'
 import {
     createEngineState,
@@ -1113,6 +1114,14 @@ async function run({ db, env, clock, stderr, framesDir, options }) {
             instances: toStart.map((rt) => ({
                 instance: rt.index,
                 rtspUrl: rt.cfg.rtspUrl,
+                capture: Array.isArray(rt.cfg.cameras) && rt.cfg.cameras.length > 0
+                    ? createTiledCapture({
+                        cameras: rt.cfg.cameras,
+                        tileWidth: rt.cfg.tileWidth,
+                        tileHeight: rt.cfg.tileHeight,
+                        logger: { warn: (msg) => stderr(msg) },
+                    })
+                    : undefined,
             })),
             frameIntervalSec: config.frameIntervalSec,
             decisionMode: config.decisionMode,

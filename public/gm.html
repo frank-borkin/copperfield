@@ -169,6 +169,24 @@
                             style="color: orange; font-weight: bold"
                         ></ion-icon>
                     </span>
+                    <br />
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-danger"
+                        id="agmpause"
+                        style="display: none"
+                    >
+                        Pause AI
+                    </button>
+                    <div
+                        id="agmsafety"
+                        class="alert alert-warning py-1 px-2 mt-1 mb-0"
+                        role="alert"
+                        style="display: none"
+                    >
+                        Safety: the AI does not monitor physical safety. A
+                        human must watch the room at all times.
+                    </div>
                 </div>
             </div>
             <div class="row">
@@ -298,6 +316,17 @@
                             $('#progress').css('background-color', 'green')
                         }
                         $('#log').html(data.log)
+                        // Pause AI toggle: only shown when the AI is enabled
+                        agmPaused = !!data.agm_paused
+                        $('#agmpause')
+                            .toggle(!!data.agm_enabled)
+                            .text(agmPaused ? 'Resume AI' : 'Pause AI')
+                            .toggleClass('btn-danger', agmPaused)
+                            .toggleClass('btn-outline-danger', !agmPaused)
+                        // Safety notice: shown while running and AI enabled
+                        $('#agmsafety').toggle(
+                            data.state == 'running' && !!data.agm_enabled
+                        )
                         // states = reset, intro, running, fail, win, post, running
                         //Enable the Start button
                         if (data.state == 'reset') {
@@ -381,6 +410,14 @@
 //                }
             })
 
+            var agmPaused = false
+            $('#agmpause').click(function () {
+                socket.emit('agm_pause', {
+                    instance: game,
+                    paused: !agmPaused,
+                    gm: document.getElementById('user').innerHTML,
+                })
+            })
             $('#shortclues').change(function () {
                 $('#cluebox').val($('#shortclues option:selected').text())
             })

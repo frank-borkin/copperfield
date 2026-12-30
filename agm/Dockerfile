@@ -26,6 +26,9 @@ COPY --from=build /usr/src/app/agm /usr/src/app/agm
 # Mount the model files read-only here and point poseEstimator.options.modelPath at them, for
 # example /opt/agm/models/movenet-multipose.onnx.
 COPY --from=build /opt/agm/models /opt/agm/models
+# ffmpeg for RTSP frame sampling and gesture frames. Distroless has no package manager, so copy a
+# static, multi-arch build onto PATH. The code spawns plain `ffmpeg`.
+COPY --from=mwader/static-ffmpeg:7.1 /ffmpeg /usr/local/bin/ffmpeg
 # Calibration_Tool port (calibrationTool.port). Publish it to the venue network only.
 EXPOSE 3103
 # A configuration refusal exits with code 78; the orchestrator must not restart on it.

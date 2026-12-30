@@ -65,7 +65,9 @@ export function captureWithFfmpeg(rtspUrl, { timeoutMs = CAPTURE_TIMEOUT_MS, spa
 
 /**
  * @param {Object} opts
- * @param {{instance: number, rtspUrl: string}[]} opts.instances   enabled instances only
+ * @param {{instance: number, rtspUrl: string, capture?: () => Promise<Buffer>}[]} opts.instances
+ *   enabled instances only. An optional per-instance `capture` (for example a tiled multi-camera
+ *   capture) replaces the default capture for that instance.
  * @param {number} opts.frameIntervalSec
  * @param {'vision'|'text-only'} opts.decisionMode
  * @param {'skip'|'view-only'} [opts.frameCapture]   used in text-only mode, default 'skip'
@@ -119,6 +121,7 @@ export function createFrameSampler({
     for (const inst of instances) {
         slots.set(inst.instance, {
             rtspUrl: inst.rtspUrl,
+            capture: inst.capture,
             running: false,
             token: 0,
             timer: null,
@@ -226,7 +229,7 @@ export function createFrameSampler({
         scheduleNext(instance, slot, token)
         let bytes
         try {
-            bytes = await capture(slot.rtspUrl)
+            bytes = await (slot.capture ? slot.capture() : capture(slot.rtspUrl))
         } catch (err) {
             if (slot.running && slot.token === token) onFailure(instance, slot, err)
             return
@@ -289,7 +292,7 @@ export function createFrameSampler({
         async captureOnce(instance) {
             const slot = slots.get(instance)
             if (!slot) throw new Error(`unknown instance ${instance}`)
-            return capture(slot.rtspUrl)
+            return slot.capture ? slot.capture() : capture(slot.rtspUrl)
         },
         /** @returns {'ok'|'camera_unavailable'|null} null for an unknown instance */
         health(instance) {
